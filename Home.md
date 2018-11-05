@@ -52,7 +52,7 @@ In this code pattern we will use Watson assistant bot for building bots and Node
 
 
 ## Flow
-![Architecture](images/architecture.png)
+![Architecture](https://github.com/IBM/watson-assistant-multi-bot-agent/blob/master/images/architecture.png)
 
 1. User accesses web application and types in a message. Nodejs application, an orchestration later, sends user message to agent bot
 2. Agent bot determines the intent of the message and responds with the specific bot details, to which the message needs to be redirected.
