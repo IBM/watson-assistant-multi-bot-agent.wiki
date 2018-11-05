@@ -2,7 +2,7 @@ Welcome to the watson-assistant-multi-bot-agent wiki!
 
 # Short Name
 
-Bots Compose - Agent Bot to redirect messages to specific Bots
+Compose bots using an agent bot
 
 # Short Description
 
