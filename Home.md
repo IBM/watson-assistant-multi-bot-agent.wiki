@@ -1,38 +1,36 @@
-Welcome to the watson-assistant-multi-bot-agent wiki!
-
-# Short Name
+# Short title
 
 Compose bots using an agent bot
 
-# Short Description
+# Long title
 
 Bots Compose showcases how Watson Assistant can be used to compose bots, serving different domains, coordinated by an Agent Bot.
 
-# Offering Type
-
-Artificial Intelligence
-
-# Introduction
-
-Generally bots address queries related to a specific domain or topic. If a user wants to query for something from a different domain then the user will have to switch to a different bot and ask question. E.g. If one wants to travel to a place, he or she might ask for weather and also book a cab or flight. The person might have to end up switching between two bots, weather bot and travel bot. What if that person could just have one interface bot which will redirect my messages to a specific bot and get answers to me? Well, this code pattern showcases an implementation of this approach.
-
 # Author
 
- [Muralidhar Chavan](https://w3.ibm.com/bluepages/profile.html?uid=222906744)
+* [Muralidhar Chavan](https://w3.ibm.com/bluepages/profile.html?uid=222906744)
 
-# Code
+# URLs
+
+### Github repo
 
 * https://github.com/IBM/watson-assistant-multi-bot-agent
 
-# Demo
+### Other URLs
 
-* N/A
+* <to be updated soon>
 
-# Video
+# Summary
 
-* Coming soon!
+Generally bots address queries related to a specific domain or topic. If a user wants to query for something from a different domain then the user will have to switch to a different bot and ask question. E.g. If one wants to travel to a place, he or she might ask for weather and also book a cab or flight. The person might have to end up switching between two bots, weather bot and travel bot. What if that person could just have one interface bot which will redirect my messages to a specific bot and get answers to me? Well, this code pattern showcases an implementation of this approach.
 
-# Overview
+# Technologies
+
+* Conversation
+* Artificial Intelligence
+* Node.js
+
+# Description
 
 Generally bots address queries related to a specific domain or topic. If a user wants to query for something from a different domain then the user will have to switch to a different bot and ask question. E.g. If I want to travel to a place, I might query for weather and also book a cab or flight. I might have to end up switching between two bots, weather bot and travel bot. What if I could just have one interface bot which will redirect my messages to a specific bot and get answers to me? Well, this code pattern showcases an implementation of this approach.
 
@@ -50,8 +48,8 @@ Advantages with this approach are:
 
 In this code pattern we will use Watson assistant bot for building bots and Nodejs application as orchestration layer.
 
+# Flow
 
-## Flow
 ![Architecture](https://github.com/IBM/watson-assistant-multi-bot-agent/blob/master/images/architecture.png)
 
 1. User accesses web application and types in a message. Nodejs application, an orchestration later, sends user message to agent bot
@@ -61,16 +59,33 @@ In this code pattern we will use Watson assistant bot for building bots and Node
 5. Nodejs application sends message to the specific bot (Travel Bot, in this case). Specific bot responds. Conversation continues between user and specific bot.
 
 
-## Included components
+# Instructions
 
-* [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation): Add a natural language interface to your application to automate interactions with your end users. Common applications include virtual agents and chat bots that can integrate and communicate on any channel or device.
-* [SDK of Node.js](https://console.bluemix.net/docs/runtimes/nodejs/index.html#nodejs_runtime): The Node.js runtime on IBM® Cloud is powered by the sdk-for-nodejs buildpack. The sdk-for-nodejs buildpack provides a complete runtime environment for Node.js apps.
+Find the detailed steps for this pattern in the [readme file](https://github.com/IBM/watson-assistant-multi-bot-agent/blob/master/README.md). The steps will show you how to:
 
+1. Create Watson Assistant service instance on IBM Cloud.
+2. Download the code from GitHub.
+2. Create bots by importing files from git repo.
+3. Configure and deploy the application on IBM Cloud.
+4. Run the application.
+5. If required, add more bots.
 
-## Featured technologies
+# Components and services
 
+* IBM Cloud
+* Node Package Manager
+* Watson Assistant (formerly Conversation)
+* SDK for Node.js
 
-# Blog
+# Runtimes
+
+* node
+
+# Related IBM Developer content
+
+# Related links
+
+# Announcement
 
 A chatbot is an application that facilitates conversation between a human and a machine, in a natural language way. Chatbots are mostly used for customer service and involves dialog between humans and bots. They use artificial intelligence technology to understand human conversation and provide with relevant information.
 
@@ -90,7 +105,4 @@ Advantages with this approach are:
 - Easy to troubleshoot issues
 - Transparent to user
 
-In this code pattern we will use [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation) bot for building bots and Nodejs application as orchestration layer.
-
-# Links
-- [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation)
+This code pattern uses [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation) bot for building bots and Nodejs application as orchestration layer.
