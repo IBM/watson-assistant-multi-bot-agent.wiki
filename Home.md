@@ -94,11 +94,11 @@ A chatbot is an application that facilitates conversation between a human and a 
 
 Typically chatbots are designed to cater to a domain specific queries from humans. e.g. a Weather Bot can handle messages such as `What is the weather forecast for today?`, `What will be the maxiumum temperature tomorrow?`, `Will it rain in the evening?`. A Travel Bot can handle questions such as `Book a cab`, `Book a flight`, `What is the flight duration between Bengaluru and Mumbai?`. A human user will have to switch between bots to ask questions related to different domain bots. There can be several bots and expecting a user to switch between bots can be unreasonable.
 
-How about having only one interface for different domain bots and the user does not need to know or switch between bots for different domain questions? Well, the [Code Pattern](https://github.com/IBM/watson-assistant-multi-bot-agent) addresses this situation. In this Code Pattern, we build two domain specific Bots along with an agent bot. Agent bot deflects the queries to the specific bot by understanding the intent of the user message. User is not bothered with switching between and bots and remains transparent to the user as to which bot responded to the query.
+How about having only one interface for different domain bots and the user does not need to know or switch between bots for different domain questions? Well, the [Code Pattern](https://github.com/IBM/watson-assistant-multi-bot-agent) addresses this situation. In this Code Pattern, we build two domain specific Bots along with an agent bot. Agent bot deflects the queries to the specific bot by understanding the intent of the user message. User is not bothered with switching between the bots and remains transparent to the user as to which bot responded to the query.
 
-In this solution, new bots and be used as plug and play with a simple configuration update. The solution becomes extendible and flexible to make necessary changes.
+In this solution, new bots can be used as plug and play with a simple configuration update. The solution becomes extensible and flexible to make necessary changes.
 
-This approach provides and seamless experience for the user. It can be used by organisations which provide a host of services to its customers like financial services, tours and travel agencies, news agencies etc..
+This approach provides a seamless experience for the user. It can be used by organisations which provide a host of services to its customers like financial services, tours and travel agencies, news agencies etc..
 
 Advantages with this approach are:
 - plug and play the bots
@@ -108,4 +108,4 @@ Advantages with this approach are:
 - Easy to troubleshoot issues
 - Transparent to user
 
-This code pattern uses [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation) bot for building bots and Nodejs application as orchestration layer.
+This code pattern uses [Watson Assistant](https://console.bluemix.net/catalog/services/watson-assistant-formerly-conversation) bot for building bots and Node.js application as orchestration layer.
