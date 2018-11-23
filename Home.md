@@ -1,6 +1,6 @@
 # Short title
 
-Compose bots using an agent bot
+Compose domain specific bots using an agent bot
 
 # Long title
 
@@ -22,7 +22,10 @@ Bots Compose showcases how Watson Assistant can be used to compose bots, serving
 
 # Summary
 
-Generally bots address queries related to a specific domain or topic. If a user wants to query for something from a different domain then the user will have to switch to a different bot and ask question. E.g. If one wants to travel to a place, he or she might ask for weather and also book a cab or flight. The person might have to end up switching between two bots, weather bot and travel bot. What if that person could just have one interface bot which will redirect my messages to a specific bot and get answers to me? Well, this code pattern showcases an implementation of this approach.
+There are scenarios where an user wants to have a conversation involving multiple domains.
+For example - When I want to travel to a place, I want to query for the weather and then book a cab or flight. I might have to end up switching between two bots, weather bot and travel bot. What if I could just have one interface bot which will redirect my messages to a specific bot and get answers to me? 
+
+Well, this code pattern showcases an implementation of this approach.
 
 # Technologies
 
