@@ -18,7 +18,7 @@ Bots Compose showcases how Watson Assistant can be used to compose bots, serving
 
 ### Other URLs
 
-* <to be updated soon>
+* [![](https://img.youtube.com/vi/godEYin0IYA/0.jpg)](https://youtu.be/godEYin0IYA)
 
 # Summary
 
